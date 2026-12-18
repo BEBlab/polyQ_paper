@@ -1,0 +1,91 @@
+"Predictor","Background","PolyQ length","n","r","p","Adjusted p-value"
+"Helicity (AGADIR)","polyP",25,243,0.256,5.22e-05,9.4e-05
+"Helicity (AGADIR)","polyP",27,248,0.198,0.0017,0.00255
+"Helicity (AGADIR)","polyP",33,287,0.312,6.59e-08,1.19e-07
+"Helicity (AGADIR)","polyP",39,280,0.316,6.63e-08,1.19e-07
+"Helicity (AGADIR)","polyP",45,288,0.332,7.65e-09,1.4e-08
+"Helicity (AGADIR)","ΔP",25,254,0.262,2.41e-05,0.000165
+"Helicity (AGADIR)","ΔP",27,290,0.195,0.000848,0.00223
+"Helicity (AGADIR)","ΔP",33,289,0.348,1.23e-09,3.68e-09
+"Helicity (AGADIR)","ΔP",39,285,0.296,3.54e-07,5.3e-07
+"Helicity (AGADIR)","ΔP",45,289,0.357,4.06e-10,9.13e-10
+"Helicity (TANGO)","polyP",25,243,0.275,1.4e-05,3.14e-05
+"Helicity (TANGO)","polyP",27,248,0.204,0.00121,0.00218
+"Helicity (TANGO)","polyP",33,287,0.286,8.66e-07,1.3e-06
+"Helicity (TANGO)","polyP",39,280,0.253,1.85e-05,2.38e-05
+"Helicity (TANGO)","polyP",45,288,0.265,5.29e-06,6.81e-06
+"Helicity (TANGO)","ΔP",25,254,0.256,3.67e-05,0.000165
+"Helicity (TANGO)","ΔP",27,290,0.192,0.000992,0.00223
+"Helicity (TANGO)","ΔP",33,289,0.299,2.15e-07,4.83e-07
+"Helicity (TANGO)","ΔP",39,285,0.228,0.000106,0.000137
+"Helicity (TANGO)","ΔP",45,289,0.277,1.68e-06,2.15e-06
+"Beta-strand propensity (TANGO)","polyP",25,243,0.076,0.235,0.235
+"Beta-strand propensity (TANGO)","polyP",27,248,0.054,0.393,0.393
+"Beta-strand propensity (TANGO)","polyP",33,287,0.088,0.136,0.153
+"Beta-strand propensity (TANGO)","polyP",39,280,0.114,0.0558,0.0628
+"Beta-strand propensity (TANGO)","polyP",45,288,0.177,0.00253,0.00285
+"Beta-strand propensity (TANGO)","ΔP",25,254,-0.204,0.00107,0.00321
+"Beta-strand propensity (TANGO)","ΔP",27,290,-0.127,0.0312,0.0401
+"Beta-strand propensity (TANGO)","ΔP",33,289,0.121,0.039,0.0439
+"Beta-strand propensity (TANGO)","ΔP",39,285,0.165,0.00525,0.0059
+"Beta-strand propensity (TANGO)","ΔP",45,289,0.174,0.00299,0.00336
+"Turn propensity (TANGO)","polyP",25,243,-0.168,0.00866,0.0111
+"Turn propensity (TANGO)","polyP",27,248,-0.063,0.326,0.38
+"Turn propensity (TANGO)","polyP",33,287,-0.206,0.000433,0.000556
+"Turn propensity (TANGO)","polyP",39,280,-0.288,9.38e-07,1.41e-06
+"Turn propensity (TANGO)","polyP",45,288,-0.294,3.61e-07,5.42e-07
+"Turn propensity (TANGO)","ΔP",25,254,-0.053,0.4,0.4
+"Turn propensity (TANGO)","ΔP",27,290,-0.021,0.723,0.723
+"Turn propensity (TANGO)","ΔP",33,289,-0.255,1.15e-05,1.72e-05
+"Turn propensity (TANGO)","ΔP",39,285,-0.309,1.03e-07,1.85e-07
+"Turn propensity (TANGO)","ΔP",45,289,-0.35,9.5e-10,1.71e-09
+"Aggregation propensity (TANGO)","polyP",25,243,0.077,0.233,0.235
+"Aggregation propensity (TANGO)","polyP",27,248,0.061,0.338,0.38
+"Aggregation propensity (TANGO)","polyP",33,287,0.002,0.975,0.975
+"Aggregation propensity (TANGO)","polyP",39,280,0.072,0.229,0.229
+"Aggregation propensity (TANGO)","polyP",45,288,0.132,0.0251,0.0251
+"Aggregation propensity (TANGO)","ΔP",25,254,-0.128,0.0415,0.0533
+"Aggregation propensity (TANGO)","ΔP",27,290,-0.198,0.000693,0.00223
+"Aggregation propensity (TANGO)","ΔP",33,289,0.042,0.474,0.474
+"Aggregation propensity (TANGO)","ΔP",39,285,0.121,0.0415,0.0415
+"Aggregation propensity (TANGO)","ΔP",45,289,0.129,0.0282,0.0282
+"AGGRESCAN Na4VSS","polyP",25,243,0.39,3.05e-10,9.15e-10
+"AGGRESCAN Na4VSS","polyP",27,248,0.229,0.000283,0.000636
+"AGGRESCAN Na4VSS","polyP",33,287,0.378,3.37e-11,1.52e-10
+"AGGRESCAN Na4VSS","polyP",39,280,0.435,2.38e-14,1.34e-13
+"AGGRESCAN Na4VSS","polyP",45,288,0.551,2.67e-24,2.4e-23
+"AGGRESCAN Na4VSS","ΔP",25,254,-0.141,0.0243,0.0365
+"AGGRESCAN Na4VSS","ΔP",27,290,-0.201,0.000581,0.00223
+"AGGRESCAN Na4VSS","ΔP",33,289,0.379,2.61e-11,2.35e-10
+"AGGRESCAN Na4VSS","ΔP",39,285,0.507,4.69e-20,4.23e-19
+"AGGRESCAN Na4VSS","ΔP",45,289,0.523,1.06e-21,9.52e-21
+"CANYA","polyP",25,243,0.251,7.46e-05,0.000112
+"CANYA","polyP",27,248,0.293,2.75e-06,1.24e-05
+"CANYA","polyP",33,287,0.346,1.67e-09,5e-09
+"CANYA","polyP",39,280,0.349,1.98e-09,4.45e-09
+"CANYA","polyP",45,288,0.392,5.21e-12,1.56e-11
+"CANYA","ΔP",25,254,-0.153,0.0144,0.0259
+"CANYA","ΔP",27,290,-0.155,0.00805,0.0121
+"CANYA","ΔP",33,289,0.223,0.000136,0.000175
+"CANYA","ΔP",39,285,0.343,2.64e-09,5.93e-09
+"CANYA","ΔP",45,289,0.358,3.62e-10,9.13e-10
+"AmyloGram","polyP",25,243,0.397,1.35e-10,6.07e-10
+"AmyloGram","polyP",27,248,0.35,1.54e-08,1.39e-07
+"AmyloGram","polyP",33,287,0.332,7.77e-09,1.75e-08
+"AmyloGram","polyP",39,280,0.365,2.88e-10,8.65e-10
+"AmyloGram","polyP",45,288,0.332,7.79e-09,1.4e-08
+"AmyloGram","ΔP",25,254,-0.105,0.0945,0.106
+"AmyloGram","ΔP",27,290,-0.119,0.0432,0.0486
+"AmyloGram","ΔP",33,289,0.259,8e-06,1.44e-05
+"AmyloGram","ΔP",39,285,0.356,6.41e-10,1.92e-09
+"AmyloGram","ΔP",45,289,0.332,6.97e-09,1.05e-08
+"CAMSOL intrinsic solubility","polyP",25,243,-0.418,1.06e-11,9.51e-11
+"CAMSOL intrinsic solubility","polyP",27,248,-0.266,2.24e-05,6.71e-05
+"CAMSOL intrinsic solubility","polyP",33,287,-0.399,2.27e-12,2.05e-11
+"CAMSOL intrinsic solubility","polyP",39,280,-0.433,2.98e-14,1.34e-13
+"CAMSOL intrinsic solubility","polyP",45,288,-0.513,8.91e-21,4.01e-20
+"CAMSOL intrinsic solubility","ΔP",25,254,0.166,0.00814,0.0183
+"CAMSOL intrinsic solubility","ΔP",27,290,0.181,0.00192,0.00345
+"CAMSOL intrinsic solubility","ΔP",33,289,-0.366,1.39e-10,6.26e-10
+"CAMSOL intrinsic solubility","ΔP",39,285,-0.485,2.99e-18,1.35e-17
+"CAMSOL intrinsic solubility","ΔP",45,289,-0.497,2.1e-19,9.45e-19
