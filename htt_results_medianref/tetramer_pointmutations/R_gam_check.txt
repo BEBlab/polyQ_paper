@@ -1,0 +1,293 @@
+
+==== ALL : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.047394   0.003869  -12.25   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 23.35  23.92 329.7  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.248   Deviance explained = 24.9%
+-REML =  21908  Scale est. = 13.069    n = 23852
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf   k-index p-value
+te(ddg_model,agg_model) 24 23.34821 0.4840519       0
+
+==== 25 | nopolyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.08093    0.01341  -6.034 1.87e-09 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                         edf Ref.df     F p-value    
+te(ddg_model,agg_model) 20.6   22.5 14.89  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.132   Deviance explained =   14%
+-REML = 2153.4  Scale est. = 17.864    n = 2209
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf     k-index p-value
+te(ddg_model,agg_model) 24 20.59598 0.001424342       0
+
+==== 25 | polyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.07103    0.01474  -4.817 1.56e-06 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 19.98  21.85 40.84  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.295   Deviance explained = 30.1%
+-REML = 2268.3  Scale est. = 12.371    n = 2148
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf    k-index p-value
+te(ddg_model,agg_model) 24 19.97621 0.00100013       0
+
+==== 27 | nopolyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.05328    0.01065  -5.004 6.01e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 20.52  22.52 22.34  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.169   Deviance explained = 17.6%
+-REML = 1949.8  Scale est. = 7.5751    n = 2454
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf     k-index p-value
+te(ddg_model,agg_model) 24 20.51942 0.002365829       0
+
+==== 27 | polyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)
+(Intercept) 0.003534   0.010876   0.325    0.745
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 19.96  21.96 22.84  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.186   Deviance explained = 19.3%
+-REML =   1670  Scale est. = 7.4081    n = 2194
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf k-index p-value
+te(ddg_model,agg_model) 24 19.95672       0       0
+
+==== 33 | nopolyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.08796    0.01039  -8.465   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 21.62  23.22 48.67  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.313   Deviance explained = 31.9%
+-REML =   1928  Scale est. = 12.417    n = 2480
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf k-index p-value
+te(ddg_model,agg_model) 24 21.62356       0       0
+
+==== 33 | polyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.03836    0.01018  -3.768 0.000168 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 22.07  23.47 54.85  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.342   Deviance explained = 34.8%
+-REML = 1876.5  Scale est. = 9.846     n = 2478
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf     k-index p-value
+te(ddg_model,agg_model) 24 22.07277 0.001489316       0
+
+==== 39 | nopolyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.06003    0.01220  -4.922 9.12e-07 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 21.22  22.87 66.16  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.379   Deviance explained = 38.5%
+-REML = 2308.9  Scale est. = 10.669    n = 2469
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf k-index p-value
+te(ddg_model,agg_model) 24 21.21618       0       0
+
+==== 39 | polyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -0.05968    0.01106  -5.396 7.47e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 22.32  23.56 65.41  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.386   Deviance explained = 39.2%
+-REML = 2042.8  Scale est. = 11.69     n = 2446
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf k-index p-value
+te(ddg_model,agg_model) 24 22.32405       0       0
+
+==== 45 | nopolyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+            Estimate Std. Error t value Pr(>|t|)   
+(Intercept) -0.03356    0.01156  -2.903  0.00373 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 22.34  23.54 69.61  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =  0.396   Deviance explained = 40.2%
+-REML = 2215.1  Scale est. = 14.123    n = 2491
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf k-index p-value
+te(ddg_model,agg_model) 24 22.34004       0       0
+
+==== 45 | polyP : te(ddg, agg) ====
+
+Family: gaussian 
+Link function: identity 
+
+Formula:
+fitness ~ te(ddg_model, agg_model, k = c(k, k))
+
+Parametric coefficients:
+             Estimate Std. Error t value Pr(>|t|)
+(Intercept) -0.005162   0.011843  -0.436    0.663
+
+Approximate significance of smooth terms:
+                          edf Ref.df     F p-value    
+te(ddg_model,agg_model) 21.34  22.99 69.15  <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+R-sq.(adj) =   0.39   Deviance explained = 39.5%
+-REML = 2257.5  Scale est. = 14.568    n = 2483
+
+-- k adequacy (k-index well below 1 with small p = k too small) --
+                        k'      edf      k-index p-value
+te(ddg_model,agg_model) 24 21.33709 1.640894e-05       0

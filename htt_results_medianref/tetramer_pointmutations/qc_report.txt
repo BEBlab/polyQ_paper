@@ -1,0 +1,66 @@
+QC / filtering report
+=====================
+n_input_variants                   313
+n_with_fitness                     2777
+n_after_filters                    23852
+dropped_low_depth                  0
+dropped_too_few_reps               0
+dropped_censored_zero_end          0
+dropped_foldx_nonconvergent        1327
+n_ddg_winsorized                   1111
+centering_basis                    all_variants
+min_start_reads                    20
+ddg_winsor                         (-5, 15.0)
+
+Dispersion by group
+-------------------
+       group  sigma2_rep  sigma_rep  median_shot  n_variants_used  frac_var_from_shot
+25 | nopolyP    0.061360   0.247710     0.003656              258            0.056236
+  25 | polyP    0.104407   0.323120     0.005746              250            0.052164
+27 | nopolyP    0.101369   0.318386     0.008272              291            0.075445
+  27 | polyP    0.096476   0.310606     0.008045              249            0.076974
+33 | nopolyP    0.058193   0.241232     0.005921              290            0.092357
+  33 | polyP    0.072194   0.268690     0.005277              288            0.068115
+39 | nopolyP    0.093251   0.305371     0.008684              286            0.085189
+  39 | polyP    0.068699   0.262104     0.006641              281            0.088145
+45 | nopolyP    0.062465   0.249930     0.006898              293            0.099448
+  45 | polyP    0.064286   0.253546     0.005906              291            0.084137
+
+Pooled model with group fixed effects
+{
+  "b_ddg_fe": -0.06546163251804188,
+  "b_agg_fe": 0.3712690397084708,
+  "r2_fe": 0.19419280581317744,
+  "n_fe": 23852
+}
+
+Config
+------
+{
+  "id_col": "n17",
+  "start_cols": "('count_e1_s0', 'count_e2_s0', 'count_e3_s0')",
+  "end_cols": "('count_e1_s1', 'count_e2_s1', 'count_e3_s1')",
+  "ev1_col": "polyQ_length",
+  "ev2_col": "polyP_status",
+  "ddg_col": "foldx_stability_avg_tetramer",
+  "ddg_sd_col": "foldx_stability_std_tetramer",
+  "agg_col": "Average_AAP_Score",
+  "reference_col": "None",
+  "min_start_reads": "20",
+  "min_reps_passing": "2",
+  "censored_handling": "exclude",
+  "pseudocount": "0.5",
+  "foldx_sd_quantile": "0.95",
+  "foldx_sd_absolute": "None",
+  "ddg_winsor": "(-5, 15.0)",
+  "agg_winsor_quantile": "None",
+  "n_boot": "2000",
+  "random_seed": "0",
+  "min_n_per_group": "25",
+  "spec_min_start": "(5, 10, 20, 50)",
+  "spec_ddg_winsor": "(None, (-5.0, 5.0), (-5.0, 10.0), (-5.0, 15.0))",
+  "spec_foldx_q": "(None, 0.95, 0.9)",
+  "spec_weighting": "('weighted', 'unweighted')",
+  "outdir": "htt_results_medianref/tetramer_pointmutations",
+  "make_plots": "True"
+}
