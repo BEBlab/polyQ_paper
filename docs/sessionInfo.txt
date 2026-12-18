@@ -1,0 +1,6 @@
+Replace this file with the output of sessionInfo() from the session that
+produced the submitted figures:
+
+    sink("docs/sessionInfo.txt"); print(sessionInfo()); sink()
+
+run_all.R prints it at the end of every run.

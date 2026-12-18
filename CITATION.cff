@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Deep mutational scanning of the huntingtin N17 domain across polyQ lengths: figure code"
+abstract: >
+  R code reproducing every figure and calculation in the accompanying paper,
+  from the processed deep mutational scanning data.
+type: software
+license: MIT
+authors:
+  - family-names: "FILL IN"
+    given-names: "FILL IN"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/stosalca/polyQ_paper"
+preferred-citation:
+  type: article
+  title: "FILL IN - paper title"
+  authors:
+    - family-names: "FILL IN"
+      given-names: "FILL IN"
+  year: 2026
+  journal: "FILL IN"
+  doi: "FILL IN"

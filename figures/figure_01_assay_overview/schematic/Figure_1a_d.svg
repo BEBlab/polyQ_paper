@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Figure 1 - complete, panels a to d
+
+  Canvas: 1800 x 1010 units = 180 x 101 mm (10 units = 1 mm).
+  Built at final printed size: do not rescale any part of it afterwards.
+
+  Panel letters are not drawn here: add them in Inkscape at 8 pt bold,
+  lowercase.
+
+  Type, the sizes used:
+    24.7 units = 7 pt bold   panel titles
+    21.2       = 6 pt        body text
+    17.6       = 5 pt        annotations, sequences, citations
+
+  Domain palette, used in every panel:
+    N17    #3B5BA5      polyQ  #D96B6B      polyP  #9AA5B5
+
+  CHECK: the CAG repeat ranges in panel a follow the usual clinical
+  classification. Replace them if your field uses different cut-offs.
+-->
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="180mm" height="101mm" viewBox="0 0 1800 1010"
+     font-family="Arial, Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+
+  <style>
+    .ttl   { font-size: 24.7px; font-weight: 700; fill: #000; }
+    .t     { font-size: 21.2px; fill: #000; }
+    .tb    { font-size: 21.2px; font-weight: 700; fill: #000; }
+    .s     { font-size: 17.6px; fill: #000; }
+    .seq   { font-size: 17.6px; font-family: "Courier New", monospace;
+             fill: #000; }
+    .boxtx { font-size: 21.2px; font-weight: 700; fill: #fff; }
+    .note  { font-size: 17.6px; fill: #1F4E9C; }
+    .ln    { fill: none; stroke: #000; stroke-width: 2.5; }
+  </style>
+
+  <rect width="1800" height="1010" fill="#ffffff"/>
+
+<!-- ===================================================================== -->
+<!-- PANEL A                                                               -->
+<!-- ===================================================================== -->
+  <text x="80" y="36" class="ttl">Huntingtin (HTT) exon 1</text>
+
+  <line x1="80" y1="76" x2="900" y2="76" stroke="#000" stroke-width="4"/>
+  <rect x="300" y="63" width="30" height="26" fill="#3B5BA5"/>
+  <rect x="330" y="63" width="70" height="26" fill="#D96B6B"/>
+  <rect x="400" y="63" width="36" height="26" fill="#9AA5B5"/>
+  <path d="M300 89 L 215 140 M436 89 L 1000 140" class="ln"
+        stroke-width="1.8" stroke-dasharray="9 6"/>
+
+  <text x="80" y="170" class="tb">Normal</text>
+  <text x="80" y="192" class="s">8&#8211;26 CAG</text>
+  <g>
+    <text x="196" y="170" class="seq">&#8230;</text>
+    <rect x="215" y="152" width="300" height="24" fill="#C3D0E8"/>
+    <text x="365" y="170" class="seq" text-anchor="middle">AGGCCTTCGAGTCCCTCAAAAGCTTC</text>
+    <rect x="515" y="152" width="170" height="24" fill="#F0B9B9"/>
+    <text x="600" y="170" class="seq" text-anchor="middle">(CAG)n</text>
+    <rect x="685" y="152" width="220" height="24" fill="#C3D0E8"/>
+    <text x="795" y="170" class="seq" text-anchor="middle">CCACCACCGCCTCCG</text>
+  </g>
+
+  <text x="80" y="240" class="tb">Expanded</text>
+  <text x="80" y="262" class="s">&#8805;36 CAG</text>
+  <g>
+    <text x="196" y="240" class="seq">&#8230;</text>
+    <rect x="215" y="222" width="300" height="24" fill="#C3D0E8"/>
+    <text x="365" y="240" class="seq" text-anchor="middle">AGGCCTTCGAGTCCCTCAAAAGCTTC</text>
+    <rect x="515" y="222" width="310" height="24" fill="#E09090"/>
+    <text x="670" y="240" class="seq" text-anchor="middle">(CAG)n</text>
+    <rect x="825" y="222" width="220" height="24" fill="#C3D0E8"/>
+    <text x="935" y="240" class="seq" text-anchor="middle">CCACCACCGCCTCCG</text>
+  </g>
+
+  <!-- repeat length as one continuous scale -->
+  <g transform="translate(80, 310)">
+    <rect x="0"   y="0" width="290" height="24" fill="#DCE6F2"/>
+    <rect x="290" y="0" width="115" height="24" fill="#F2E2C0"/>
+    <rect x="405" y="0" width="115" height="24" fill="#F0C4A8"/>
+    <rect x="520" y="0" width="290" height="24" fill="#D98282"/>
+    <rect x="0"   y="0" width="810" height="24" fill="none"
+          stroke="#8C8C8C" stroke-width="1.5"/>
+    <text x="145" y="17" class="s" text-anchor="middle">8&#8211;26</text>
+    <text x="348" y="17" class="s" text-anchor="middle">27&#8211;35</text>
+    <text x="462" y="17" class="s" text-anchor="middle">36&#8211;39</text>
+    <text x="665" y="17" class="s" text-anchor="middle">&#8805;40</text>
+    <text x="145" y="44" class="s" text-anchor="middle">unaffected</text>
+    <text x="348" y="44" class="s" text-anchor="middle">intermediate</text>
+    <text x="462" y="44" class="s" text-anchor="middle">reduced</text>
+    <text x="462" y="62" class="s" text-anchor="middle">penetrance</text>
+    <text x="665" y="44" class="s" text-anchor="middle">full penetrance</text>
+    <text x="405" y="88" class="s" text-anchor="middle">CAG repeat number</text>
+  </g>
+
+  <!-- protein domains -->
+  <g transform="translate(1150, 140)">
+    <text x="265" y="-28" class="ttl" text-anchor="middle">Exon 1 protein</text>
+    <rect x="0"   y="0" width="125" height="38" rx="4" fill="#3B5BA5"/>
+    <text x="62"  y="26" class="boxtx" text-anchor="middle">N17</text>
+    <rect x="125" y="0" width="245" height="38" rx="4" fill="#D96B6B"/>
+    <text x="247" y="26" class="boxtx" text-anchor="middle">polyQ</text>
+    <rect x="370" y="0" width="155" height="38" rx="4" fill="#9AA5B5"/>
+    <text x="447" y="26" class="boxtx" text-anchor="middle">polyP</text>
+
+    <path d="M62 54 V 82 h 150" fill="none" stroke="#3B5BA5" stroke-width="2.5"/>
+    <path d="M228 82 l -16 -7 v 14 z" fill="#3B5BA5"/>
+    <path d="M447 54 V 82 h -150" fill="none" stroke="#9AA5B5" stroke-width="2.5"/>
+    <path d="M281 82 l 16 -7 v 14 z" fill="#9AA5B5"/>
+
+    <text x="62"  y="116" class="t" text-anchor="middle" fill="#3B5BA5">promotes</text>
+    <text x="62"  y="138" class="t" text-anchor="middle" fill="#3B5BA5">nucleation</text>
+    <text x="455" y="116" class="t" text-anchor="middle" fill="#5A6675">protects from</text>
+    <text x="455" y="138" class="t" text-anchor="middle" fill="#5A6675">nucleation</text>
+
+    <text x="265" y="186" class="note" text-anchor="middle">this study: mutate N17, vary polyQ,</text>
+    <text x="265" y="208" class="note" text-anchor="middle">with and without polyP</text>
+  </g>
+
+<!-- ===================================================================== -->
+<!-- PANEL B   library design                                              -->
+<!-- ===================================================================== -->
+  <text x="300" y="530" class="ttl" text-anchor="middle">N17 mutagenesis and cloning</text>
+
+  <!-- mutated sequences: one row per mutated position -->
+  <g>
+    <rect x="60" y="562" width="220" height="104" rx="4"
+          fill="none" stroke="#3B5BA5" stroke-width="2"/>
+    <text x="72" y="592" class="seq"><tspan fill="#D96B6B">A</tspan>TLEKLMKAFESLKSF</text>
+    <text x="72" y="616" class="seq">A<tspan fill="#D96B6B">T</tspan>LEKLMKAFESLKSF</text>
+    <text x="72" y="640" class="seq">AT<tspan fill="#D96B6B">L</tspan>EKLMKAFESLKSF</text>
+    <text x="170" y="660" class="s" text-anchor="middle">&#8942;</text>
+    <text x="170" y="694" class="t" text-anchor="middle">N17</text>
+    <text x="170" y="716" class="s" text-anchor="middle">every position mutated</text>
+  </g>
+
+  <text x="300" y="620" class="t" text-anchor="middle">&#215;</text>
+
+  <!-- polyQ lengths -->
+  <g>
+    <rect x="326" y="576" width="55"  height="14" fill="#D96B6B"/>
+    <rect x="326" y="598" width="75"  height="14" fill="#D96B6B"/>
+    <rect x="326" y="620" width="95"  height="14" fill="#D96B6B"/>
+    <rect x="326" y="642" width="118" height="14" fill="#D96B6B"/>
+    <text x="385" y="694" class="t" text-anchor="middle">polyQ</text>
+    <text x="385" y="716" class="s" text-anchor="middle">a series of lengths</text>
+  </g>
+
+  <text x="470" y="620" class="t" text-anchor="middle">&#215;</text>
+
+  <!-- polyP status -->
+  <g>
+    <rect x="496" y="590" width="92" height="26" rx="3" fill="#9AA5B5"/>
+    <text x="542" y="609" class="s" text-anchor="middle" fill="#fff">polyP</text>
+    <rect x="496" y="628" width="92" height="26" rx="3" fill="none"
+          stroke="#9AA5B5" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="542" y="647" class="s" text-anchor="middle" fill="#5A6675">&#916;P</text>
+    <text x="542" y="694" class="t" text-anchor="middle">polyP</text>
+    <text x="542" y="716" class="s" text-anchor="middle">present or absent</text>
+  </g>
+
+  <text x="60" y="800" class="t">For each N17 library:</text>
+  <text x="60" y="824" class="tb">320 single-residue variants</text>
+  <text x="60" y="848" class="s">(16 positions &#215; 20 residues), each on its own plasmid</text>
+
+<!-- ===================================================================== -->
+<!-- PANEL C   selection                                                   -->
+<!-- =====================================================================
+
+     The logic drawn here:
+       soluble  -> endogenous Sup35 stays free -> translation terminates at
+                   the ade1-14 premature stop  -> no adenine -> no growth
+       nucleated-> the Sup35N-N17-Q-P fusion seeds an aggregate that
+                   recruits the endogenous Sup35 -> Sup35 depleted ->
+                   stop read through -> adenine made -> growth
+-->
+  <text x="940" y="530" class="ttl" text-anchor="middle">Selection in yeast</text>
+  <text x="940" y="554" class="s" text-anchor="middle">(Chandramowlishwaran et al. 2018; Seuma et al. 2021)</text>
+
+  <!-- soluble -->
+  <g>
+    <text x="820" y="594" class="tb" text-anchor="middle">Non-nucleating variant</text>
+
+    <!-- yeast cell -->
+    <ellipse cx="820" cy="652" rx="92" ry="44" fill="#FBF6EF"
+             stroke="#C4A98E" stroke-width="2"/>
+
+    <!-- fusion protein, soluble -->
+    <g>
+      <rect x="760" y="624" width="46" height="18" rx="9" fill="#E8D5C4"
+            stroke="#B59A82" stroke-width="1.5"/>
+      <rect x="806" y="624" width="56" height="18" rx="9" fill="#D96B6B"
+            stroke="#A84F4F" stroke-width="1.5"/>
+    </g>
+
+    <!-- endogenous Sup35, free -->
+    <g fill="#E0A33E" stroke="#B07C22" stroke-width="1.5">
+      <ellipse cx="770" cy="668" rx="15" ry="10"/>
+      <ellipse cx="812" cy="676" rx="15" ry="10"/>
+      <ellipse cx="856" cy="666" rx="15" ry="10"/>
+    </g>
+
+    <text x="820" y="716" class="s" text-anchor="middle">fusion stays soluble;</text>
+    <text x="820" y="736" class="s" text-anchor="middle">Sup35 free and functional</text>
+    <text x="820" y="760" class="s" text-anchor="middle"><tspan font-style="italic">ade1-14</tspan> stop not read through</text>
+
+    <path class="ln" d="M820 774 V 800"/>
+    <path d="M820 814 l -7 -16 h 14 z"/>
+
+    <!-- petri dish, top view: rim, agar, no colonies -->
+    <g>
+      <ellipse cx="820" cy="862" rx="62" ry="30" fill="#EDE6D6"
+               stroke="#A9A08C" stroke-width="2"/>
+      <ellipse cx="820" cy="862" rx="54" ry="24" fill="#F6F1E4"
+               stroke="#C0B8A4" stroke-width="1.5"/>
+    </g>
+    <text x="820" y="918" class="t" text-anchor="middle">no growth</text>
+  </g>
+
+  <!-- nucleated -->
+  <g>
+    <text x="1090" y="594" class="tb" text-anchor="middle">Nucleating variant</text>
+
+    <ellipse cx="1090" cy="652" rx="92" ry="44" fill="#FBF6EF"
+             stroke="#C4A98E" stroke-width="2"/>
+
+    <!-- the fusion seeds a fibre; endogenous Sup35 is captured into it -->
+    <g>
+      <rect x="1022" y="620" width="46" height="16" rx="8" fill="#E8D5C4"
+            stroke="#B59A82" stroke-width="1.5"/>
+      <rect x="1068" y="620" width="54" height="16" rx="8" fill="#D96B6B"
+            stroke="#A84F4F" stroke-width="1.5"/>
+      <rect x="1028" y="638" width="46" height="16" rx="8" fill="#E8D5C4"
+            stroke="#B59A82" stroke-width="1.5"/>
+      <rect x="1074" y="638" width="54" height="16" rx="8" fill="#D96B6B"
+            stroke="#A84F4F" stroke-width="1.5"/>
+      <rect x="1034" y="656" width="46" height="16" rx="8" fill="#E8D5C4"
+            stroke="#B59A82" stroke-width="1.5"/>
+      <rect x="1080" y="656" width="54" height="16" rx="8" fill="#D96B6B"
+            stroke="#A84F4F" stroke-width="1.5"/>
+
+      <!-- endogenous Sup35 recruited onto the growing aggregate -->
+      <g fill="#E0A33E" stroke="#B07C22" stroke-width="1.5">
+        <ellipse cx="1040" cy="682" rx="14" ry="9"/>
+        <ellipse cx="1072" cy="686" rx="14" ry="9"/>
+        <ellipse cx="1104" cy="680" rx="14" ry="9"/>
+      </g>
+      <path d="M1040 673 V 666 M1072 677 V 670 M1104 671 V 666"
+            stroke="#B07C22" stroke-width="1.5" fill="none"/>
+    </g>
+
+    <text x="1090" y="716" class="s" text-anchor="middle">fusion nucleates and</text>
+    <text x="1090" y="736" class="s" text-anchor="middle">sequesters endogenous Sup35</text>
+    <text x="1090" y="760" class="s" text-anchor="middle"><tspan font-style="italic">ade1-14</tspan> stop read through</text>
+
+    <path class="ln" d="M1090 774 V 800"/>
+    <path d="M1090 814 l -7 -16 h 14 z"/>
+
+    <g>
+      <ellipse cx="1090" cy="862" rx="62" ry="30" fill="#EDE6D6"
+               stroke="#A9A08C" stroke-width="2"/>
+      <ellipse cx="1090" cy="862" rx="54" ry="24" fill="#F6F1E4"
+               stroke="#C0B8A4" stroke-width="1.5"/>
+      <g fill="#C94F4F">
+        <circle cx="1064" cy="856" r="4"/><circle cx="1082" cy="868" r="4"/>
+        <circle cx="1100" cy="852" r="4"/><circle cx="1114" cy="866" r="4"/>
+        <circle cx="1076" cy="846" r="4"/><circle cx="1098" cy="872" r="4"/>
+        <circle cx="1118" cy="852" r="4"/><circle cx="1060" cy="870" r="4"/>
+      </g>
+    </g>
+    <text x="1090" y="918" class="t" text-anchor="middle">growth</text>
+  </g>
+
+  <text x="955" y="952" class="s" text-anchor="middle">selective medium, &#8722;adenine</text>
+
+  <!-- key -->
+  <g transform="translate(688, 974)">
+    <rect x="0" y="-9" width="26" height="12" rx="6" fill="#E8D5C4"
+          stroke="#B59A82" stroke-width="1.5"/>
+    <text x="32" y="1" class="s">Sup35N</text>
+    <rect x="108" y="-9" width="26" height="12" rx="6" fill="#D96B6B"
+          stroke="#A84F4F" stroke-width="1.5"/>
+    <text x="140" y="1" class="s">N17-polyQ-polyP</text>
+    <ellipse cx="300" cy="-3" rx="13" ry="8" fill="#E0A33E"
+             stroke="#B07C22" stroke-width="1.5"/>
+    <text x="320" y="1" class="s">endogenous Sup35</text>
+  </g>
+
+<!-- ===================================================================== -->
+<!-- PANEL D   sequencing and scoring                                      -->
+<!-- =====================================================================
+
+     Every cell carries one plasmid, so one variant. On non-selective medium
+     all of them grow and every variant is present. On selective medium only
+     the cells whose variant nucleates grow, so those variants are enriched.
+     Sequencing both pools gives the two frequencies the score is built from.
+-->
+  <text x="1500" y="530" class="ttl" text-anchor="middle">Sequencing and scoring</text>
+
+  <text x="1352" y="580" class="tb" text-anchor="middle">Input</text>
+  <text x="1352" y="600" class="s" text-anchor="middle">non-selective medium</text>
+  <text x="1648" y="580" class="tb" text-anchor="middle">Output</text>
+  <text x="1648" y="600" class="s" text-anchor="middle">&#8722;adenine</text>
+
+  <!-- input: one cell per variant, all present -->
+  <g transform="translate(1352, 666)">
+    <g>
+      <ellipse cx="-54" cy="-22" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-54" cy="-22" r="6" fill="none" stroke="#3B5BA5" stroke-width="2"/>
+
+      <ellipse cx="-12" cy="-30" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-12" cy="-30" r="6" fill="none" stroke="#D96B6B" stroke-width="2"/>
+
+      <ellipse cx="30" cy="-20" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="30" cy="-20" r="6" fill="none" stroke="#E0A33E" stroke-width="2"/>
+
+      <ellipse cx="-38" cy="10" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-38" cy="10" r="6" fill="none" stroke="#5FA85F" stroke-width="2"/>
+
+      <ellipse cx="4" cy="4" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="4" cy="4" r="6" fill="none" stroke="#8E6FBF" stroke-width="2"/>
+
+      <ellipse cx="46" cy="12" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="46" cy="12" r="6" fill="none" stroke="#4FA8A8" stroke-width="2"/>
+    </g>
+  </g>
+
+  <text x="1352" y="712" class="s" text-anchor="middle">every cell carries one variant;</text>
+  <text x="1352" y="732" class="s" text-anchor="middle">all variants grow</text>
+
+  <!-- output: only the nucleating variants have grown, so they dominate -->
+  <g transform="translate(1648, 666)">
+    <g>
+      <ellipse cx="-50" cy="-26" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-50" cy="-26" r="6" fill="none" stroke="#D96B6B" stroke-width="2"/>
+
+      <ellipse cx="-8" cy="-32" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-8" cy="-32" r="6" fill="none" stroke="#5FA85F" stroke-width="2"/>
+
+      <ellipse cx="34" cy="-24" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="34" cy="-24" r="6" fill="none" stroke="#D96B6B" stroke-width="2"/>
+
+      <ellipse cx="-34" cy="6" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="-34" cy="6" r="6" fill="none" stroke="#5FA85F" stroke-width="2"/>
+
+      <ellipse cx="8" cy="2" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="8" cy="2" r="6" fill="none" stroke="#D96B6B" stroke-width="2"/>
+
+      <ellipse cx="50" cy="8" rx="18" ry="13" fill="#FBF6EF"
+               stroke="#C4A98E" stroke-width="1.8"/>
+      <circle cx="50" cy="8" r="6" fill="none" stroke="#5FA85F" stroke-width="2"/>
+    </g>
+  </g>
+
+  <text x="1648" y="712" class="s" text-anchor="middle">only nucleating variants grow;</text>
+  <text x="1648" y="732" class="s" text-anchor="middle">those plasmids are enriched</text>
+
+  <path class="ln" d="M1352 748 L 1492 786 M1648 748 L 1508 786"/>
+  <path class="ln" d="M1500 786 V 806"/>
+  <path d="M1500 820 l -7 -16 h 14 z"/>
+
+  <text x="1500" y="850" class="t" text-anchor="middle">Deep sequencing of both pools</text>
+
+  <g>
+    <rect x="1216" y="868" width="568" height="118" rx="5"
+          fill="none" stroke="#000" stroke-width="2"/>
+    <text x="1500" y="896" class="tb" text-anchor="middle">Amyloid nucleation score</text>
+    <text x="1500" y="930" class="t" text-anchor="middle">
+      <tspan font-style="italic">NS</tspan><tspan font-size="14" dy="4">i</tspan><tspan
+        dy="-4" dx="5">= ln(</tspan><tspan font-style="italic">F</tspan><tspan
+        font-size="14" dy="4">i,output</tspan><tspan dy="-4" dx="2">/</tspan><tspan
+        font-style="italic">F</tspan><tspan font-size="14" dy="4">i,input</tspan><tspan
+        dy="-4" dx="2">) &#8722; ln(</tspan><tspan font-style="italic">F</tspan><tspan
+        font-size="14" dy="4">WT,output</tspan><tspan dy="-4" dx="2">/</tspan><tspan
+        font-style="italic">F</tspan><tspan font-size="14" dy="4">WT,input</tspan><tspan
+        dy="-4">)</tspan>
+    </text>
+    <text x="1500" y="956" class="s" text-anchor="middle">
+      <tspan font-style="italic">F</tspan> = read frequency of a variant in each pool
+    </text>
+    <text x="1500" y="976" class="s" text-anchor="middle">
+      NS = 0 is wild-type-like; NS &gt; 0 nucleates more, NS &lt; 0 less
+    </text>
+  </g>
+
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkMjBjMDdlOS01YmY0LTQ5YmMtYmVjMC1hMjk2MTZiNzcxNzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOtQgKBmCZg9iRrPJbmzUDAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjOGUyM2E1Mi0zMzk4LTQ5NGYtYWVkOC1jYmFkOTkwMTA5N2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoILTaFjSbi+lPiTL06lA0ggAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg9MqWC9/2dEhyBFfZON0dbrENXYdZlWym59PJTVHla6OkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKR5XtgyQEjPBYmUyIbKQSgAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIOiyvUCjKrhvavtZqQzDi+wUFYny4uwkTmT8ig4bdJerZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUw7Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQyMGMwN2U5LTViZjQtNDliYy1iZWMwLWEyOTYxNmI3NzE3Mi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJiZmM0OTA4LTQ1YWEtNGUwYy05MGNjLWY0N2IwOTk0MTY5MXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD0ypYL3/Z0SHIEV9k43R1usQ1dh1mVbKbn08lNUeVro6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbhBRFByJEohWVgt9tpk+HEyiP9I9ceHgjbKniXLKS1SiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggRo3Ht09pAPmnBxTbguVFw8oPoLAVOvZWgx60iKdYYF90Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQE5If3iIDHTdDiaeuMW8MNx09+WKvphZlyRqWZh5jEJghVGcMqRmQ2/YkjLU4rpIL5ejpz/yH7CTm6MEVUF0tiw=</c2pa:manifest></metadata></svg>
